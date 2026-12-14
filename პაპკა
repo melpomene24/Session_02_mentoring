@@ -1,0 +1,35 @@
+console.log("hi there!");
+console.log("i am excited to talk to you");
+let bot;
+bot= "teacherbot";
+let botLocation= "the universe";
+console.log("Allow me to introduce myself");
+let botIntroduction= "my name is"+ bot +".";
+console.log(botIntroduction);
+let botLocationSentence="I live in" + botLocation +".";
+console.log(botLocationSentence);
+bot= "professorBot";
+let nicknameIntroduction= "My nickname is" + bot +".";
+console.log(nicknameIntroduction);
+//my nickname "teacherbot" has changed to "professorBot" bc i changed the value...
+bot= "awesomeTeacherBot";
+let newNicknameGreating= "i love my nickname but I wish people would call me" +bot+ ".";
+console.log(newNicknameGreating); 
+let favoriteSubject= "Computer Science";
+let favoriteSubjectSentence= "my favorite subject is" + favoriteSubject +".";
+console.log(favoriteSubjectSentence);
+console.log("Well, it was nice talk to you. Have a great day!"); 
+//გაშვებამდე კომენტარი: ეს არის ჩემი პირველი ბოტი, მომდევნო ეტაპსაც გაჩვენებთ არ დაგიმალავთ :დ
+//გაშვების შემდგომ
+console.log("--- template literals---")
+    console.log(`my name is ${bot}.`);
+    console.log(`I live in ${botLocation}.`);
+    console.log(`I love my nickname but I wish people would call me ${bot}.`);
+    console.log(`My favorite subject is ${favoriteSubject}.`);
+    
+    
+    
+
+
+
+
